@@ -1,0 +1,415 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+.video-back {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    overflow: hidden;
+}
+.video-back video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: -1;
+}
+
+.par-back {
+  position: fixed;
+  z-index: 10;
+  top: 95%;
+  left: 0%;
+  color: white;
+  font-family: 'Orbitron', sans-serif;
+  text-shadow:0 0 10px rgba(255, 140, 0, 0.9) ;
+
+}
+
+
+/* discord */
+.buttons {
+    position: absolute;
+    font-size: x-large;
+    font-weight: bolder;
+    top: 90%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    gap: 20px;
+    z-index: 1;
+}
+/* From Uiverse.io by DarthKarim */ 
+.playstore-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid hsl(32, 100%, 50%);
+  border-radius: 9999px;
+  background-color: rgba(0, 0, 0, 0);
+  padding: 0.625rem 1.5rem;
+  text-align: center;
+  color: rgba(255, 255, 255, 1);
+  outline: 0;
+  transition: all 0.8s ease;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.playstore-button:hover {
+  background-color: transparent;
+  box-shadow: 0 0 20px rgba(255, 136, 0, 0.6);
+  color: rgb(248, 172, 9);
+}
+
+.icon {
+  height: 1.5rem;
+  width: 1.5rem;
+  
+}
+
+.texts {
+  margin-left: 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1;
+}
+
+.text-1 {
+  margin-bottom: 0.25rem;
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.text-2 {
+  font-weight: 600;
+}
+/* From Uiverse.io by andrew-demchenk0 */ 
+.button {
+  position: relative;
+  border-radius: 9999px;
+  border: 2px solid hsl(32, 100%, 50%);
+  background-color: transparent;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.9rem 1.5rem;
+  transition: all 0.8s ease;
+  text-decoration: none;  /* Add this line to remove underline */
+  cursor: pointer;
+  margin: 0 10px;        /* Add this to keep the pointer cursor */
+}
+
+.texta {
+  color: white;
+  font-weight: bold;
+  font-size: x-large;
+  line-height: 1rem;
+  transition: color 0.3s ease;
+  position: relative;
+  z-index: 1;
+  pointer-events: none;
+  margin-left: 2.5rem;
+}
+
+
+.icons {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  transition: transform 0.5s;
+  pointer-events: none;
+}
+
+.button:hover {
+  cursor: pointer;
+  background-color: transparent;
+  box-shadow: 0 0 20px rgba(255, 136, 0, 0.6);
+  color: rgb(248, 172, 9);
+}
+
+.button:hover .texta {
+  color: rgb(248, 172, 9);
+}
+/* youtube */
+/* From Uiverse.io by Mangesh636 */ 
+.botton {
+  background-color: transparent;
+  position: relative;
+  padding: 0.9rem 1.5rem;
+  display: inline-flex;
+  align-items: center;
+  font-size: x-large;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+  border: 2px solid hsl(32, 100%, 50%);
+  border-radius: 9999px;
+  outline: none;
+  overflow: hidden;
+  color: white;
+  text-align: center;
+  transition: all 0.8s ease;
+  margin: 0 10px;
+}
+
+.botton span {
+  margin: 25px;
+}
+
+.botton:hover {
+  cursor: pointer;
+  background-color: transparent;
+  box-shadow: 0 0 20px rgba(255, 136, 0, 0.6);
+  color: rgb(248, 172, 9);
+}
+
+.botton:hover::before {
+  cursor: pointer;
+  background-color: transparent;
+  box-shadow: 0 0 20px rgba(255, 136, 0, 0.6);
+  color: rgb(248, 172, 9);
+}
+/* download */
+.download {
+  z-index: 1;
+  position: absolute;
+  top: 05%;
+  left: 20%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 9999px;
+  font-size: large;
+  font-weight: bold;
+  align-items: center;
+  color: white;
+  padding: 0.9rem 1.5rem;
+  text-decoration: none;
+  border: 2px solid hsl(32, 100%, 50%);
+  outline: none;
+  overflow: hidden;
+  transition: all 0.8s ease;
+  margin: 0 10px;
+  font-family: 'Orbitron', sans-serif;
+  font-style: normal;
+  font-optical-sizing: auto;
+}
+.download:hover {
+  cursor: pointer;
+  background-color: rgb(208, 147, 15);
+  box-shadow: 0 0 20px rgba(255, 136, 0, 0.6);
+  color: black;
+}
+.ez {
+  z-index: 1;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  justify-content: center;
+  gap: 20px;
+  background-color: transparent;
+  cursor: pointer;
+  border-radius: 9999px;
+  font-size: large;
+  font-weight: bolder;
+  align-items: center;
+  color: white;
+  padding: 0.9rem 1.5rem;
+  text-decoration: none;
+  border: 2px solid hsl(32, 100%, 50%);
+  outline: none;
+  overflow: hidden;
+  transition: all 0.8s ease;
+  margin: 0 10px;
+  font-family: 'Orbitron', sans-serif;
+  font-style: normal;
+  font-optical-sizing: auto;
+  top: 05%;
+  left: 80%;
+}
+.ez:hover {
+  cursor: pointer;
+  background-color: rgb(208, 147, 15);
+  box-shadow: 0 0 20px rgba(255, 136, 0, 0.6);
+  color: black;
+}
+/* /* video area */
+.video-section {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 10;
+    text-align: center;
+    width: 90%;
+    max-width: 700px;
+    display: flex;          /* Add this */
+    flex-direction: column; /* Add this */
+    align-items: center
+}
+.video-title {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 4rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    text-align: center;
+    position: relative;
+    
+    /* Enhanced gradient matching the background flames */
+    background: linear-gradient(
+        180deg,
+        #2e2701 0%,
+        #311e02 25%,
+        #563103 50%,
+        #4d1602 75%,
+        #5d1b05 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    
+    /* Multi-layered glow matching the fire columns */
+    filter: 
+        drop-shadow(0 0 5px rgba(255, 215, 0, 0.9))
+        drop-shadow(0 0 15px rgba(255, 140, 0, 0.8))
+        drop-shadow(0 0 30px rgba(255, 69, 0, 0.6))
+        drop-shadow(0 0 50px rgba(204, 51, 0, 0.4));
+    
+    /* Fire flicker animation */
+    animation: fireFlicker 3s ease-in-out infinite alternate;
+}
+
+
+
+/* Optional: Add a subtle text stroke for better definition against dark background */
+.video-title::before {
+    content: attr(data-text);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    -webkit-text-stroke: 2px rgba(255, 69, 0, 0.3);
+    -webkit-text-fill-color: transparent;
+}
+
+@keyframes glowPulse {
+    from {
+        filter: drop-shadow(0 0 10px rgba(255, 140, 0, 0.8))
+                drop-shadow(0 0 20px rgba(255, 140, 0, 0.6))
+                drop-shadow(0 0 30px rgba(255, 69, 0, 0.4));
+    }
+    to {
+        filter: drop-shadow(0 0 15px rgba(255, 140, 0, 1))
+                drop-shadow(0 0 30px rgba(255, 140, 0, 0.8))
+                drop-shadow(0 0 45px rgba(255, 69, 0, 0.6));
+    }
+}
+.video-container {
+    z-index: 1;
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16/9;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    border: 2px solid hsl(32, 100%, 50%);
+    box-shadow: 0 0 20px rgba(255, 136, 0, 0.3);
+    transition: all 0.3s ease;
+    background: #000;
+}
+.video-container:hover {
+    box-shadow: 0 0 30px rgba(255, 136, 0, 0.6);
+    transform: scale(1.02);
+}
+.video-thumbnail {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+.video-container:hover .video-thumbnail {
+    transform: scale(1.1);
+}
+.play-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+.video-container:hover .play-overlay {
+    background: rgba(0, 0, 0, 0.1);
+}
+.play-button {
+    width: 80px;
+    height: 55px;
+    background: rgba(255, 0, 0, 0.9);
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 30px rgba(255, 0, 0, 0.5);
+    position: relative;
+}
+.play-button::before {
+    content: '';
+    position: absolute;
+    inset: -4px;
+    border-radius: 20px;
+    background: linear-gradient(45deg, #ff0000, #ff8800);
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+.video-container:hover .play-button::before {
+    opacity: 1;
+}
+
+.play-icon {
+    color: white;
+    font-size: 24px;
+}
+
+.video-container:hover .play-button {
+    transform: scale(1.1);
+}
+
+.duration-badge {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: 700;
+    border: 1px solid rgba(255, 136, 0, 0.3);
+    font-family: Arial, sans-serif;
+}
